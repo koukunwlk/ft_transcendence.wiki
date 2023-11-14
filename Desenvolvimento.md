@@ -1,6 +1,3 @@
-# Rotina
-
-## Desenvolvimento
 Ao iniciar o desenvolvimento de uma nova funcionalidade seguir os passos abaixo
 - Não de *git add .*
 - Criar uma branch a partir da main com um nome legível sobre o que esta sendo desenvolvido nessa branch ex: feat-add-auth, refactor-pong-arena
